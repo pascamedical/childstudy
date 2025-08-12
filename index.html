@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Child Functioning Studies - Centre for Cognitive and Affective Neuroscience</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #1B365D;
+            --secondary-color: #45A29E;
+            --accent-color: #FF6B6B;
+            --text-dark: #2C3E50;
+            --text-light: #ffffff;
+            --gray-light: #F8F9FA;
+            --gray-medium: #E9ECEF;
+            --transition: all 0.3s ease;
+            --shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: var(--text-light);
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 1.2rem;
+        }
+
+        .tabs {
+            display: flex;
+            justify-content: center;
+            background: var(--gray-light);
+            padding: 15px 0;
+            box-shadow: var(--shadow);
+        }
+
+        .tab-button {
+            background: none;
+            border: none;
+            padding: 10px 20px;
+            font-size: 1rem;
+            font-weight: 500;
+            color: var(--text-dark);
+            cursor: pointer;
+            transition: var(--transition);
+            border-bottom: 3px solid transparent;
+        }
+
+        .tab-button:hover, .tab-button.active {
+            color: var(--primary-color);
+            border-bottom-color: var(--accent-color);
+        }
+
+        .content-section {
+            display: none;
+            padding: 40px 20px;
+        }
+
+        .content-section.active {
+            display: block;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .content-text {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .cta-button {
+            background: var(--primary-color);
+            color: var(--text-light);
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+
+        .cta-button:hover {
+            background: var(--accent-color);
+        }
+
+        .footer {
+            background: var(--gray-medium);
+            color: var(--text-dark);
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+        }
+
+        .list {
+            margin: 20px 0;
+            padding-left: 20px;
+        }
+
+        .list li {
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <h1>Child Functioning Studies</h1>
+        <p>Understanding and enhancing the cognitive and socio-emotional development of children</p>
+    </header>
+
+    <div class="tabs">
+        <button class="tab-button active" onclick="showTab('child-functioning')">Child Functioning Studies</button>
+    </div>
+
+    <div class="container">
+        <!-- Child Functioning Studies Tab -->
+        <div id="child-functioning" class="content-section active">
+            <h2 class="section-title">Reference Home - CHILD Cohort Study</h2>
+            <p class="content-text">
+                At the Child Functioning Lab, we are dedicated to understanding and enhancing the cognitive and socio-emotional development of children. Our interdisciplinary research explores how children think, learn, regulate emotions, and interact with others — especially in contexts of neurodiversity, educational inequality, and low-resource environments.
+            </p>
+            <h3 class="section-title">Core Areas of Focus</h3>
+            <ul class="list">
+                <li><strong>Early Childhood Development:</strong> Physical, cognitive, language, and socio-emotional development.</li>
+                <li><strong>Cognitive Skills Functioning:</strong> Working memory, executive functions, attention, and academic skills.</li>
+                <li><strong>Socio-Emotional Processing:</strong> Self-awareness, self-regulation, and interpersonal skills.</li>
+                <li><strong>Genetics:</strong> Familial patterns, polygenic risk, and gene-environment interactions.</li>
+                <li><strong>Brain Studies:</strong> MRI, EEG, and eye-tracking for understanding brain-behavior relationships.</li>
+                <li><strong>Tech and Virtual Reality:</strong> Innovative tools like EPELI and MAIJU for motor and cognitive assessments.</li>
+                <li><strong>Environmental Factors:</strong> Parental stress, caregiving, and early learning opportunities.</li>
+            </ul>
+            <p class="content-text">
+                Join us in shaping a future where every child’s potential is understood, supported, and celebrated.
+            </p>
+            <div class="cta-buttons">
+                <a href="#" class="cta-button">Participate</a>
+                <a href="#" class="cta-button">ChildfunDb</a>
+                <a href="#" class="cta-button">Follow Us on Social Media</a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        &copy; 2025 Centre for Cognitive and Affective Neuroscience. All rights reserved.
+    </footer>
+
+    <script>
+        function showTab(tabId) {
+            const sections = document.querySelectorAll('.content-section');
+            const buttons = document.querySelectorAll('.tab-button');
+
+            sections.forEach(section => section.classList.remove('active'));
+            buttons.forEach(button => button.classList.remove('active'));
+
+            document.getElementById(tabId).classList.add('active');
+            event.target.classList.add('active');
+        }
+    </script>
+</body>
+</html>
